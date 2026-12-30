@@ -21,6 +21,7 @@
     <ClCompile Include="bindec.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
+    <ClCompile Include="timer.cpp">
     <ClCompile Include="clock.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
@@ -29,6 +30,7 @@
     <ClInclude Include="bindec.h">
       <Filter>Файлы заголовков</Filter>
     </ClInclude>
+    <ClInclude Include="timer.h">
     <ClInclude Include="clock.h">
       <Filter>Файлы заголовков</Filter>
     </ClInclude>

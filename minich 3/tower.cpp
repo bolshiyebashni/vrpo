@@ -4,6 +4,7 @@
 #include <clocale>
 
 #include "bindec.h"
+#include "timer.h"
 #include "clock.h"
 
 int main() {
@@ -13,6 +14,7 @@ int main() {
 	while (c != '6') {
 		std::cout << "\nВыберите пункт меню:\n"
 			<< " 1. Перевод числа из двоичной системы в десятичную и обратно.\n"
+			<< " 3. Таймер.\n"
 			<< " 2. Часы (вывод текущего времени).\n"
 			<< " 6. Выход.\n> ";
 		std::cin >> c;
@@ -41,6 +43,8 @@ int main() {
 			}
 			break;
 		}
+		case '3': {
+			startTimer();
 		case '2': {
 			runClock();
 			break;

@@ -141,11 +141,13 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="bindec.cpp" />
+    <ClCompile Include="timer.cpp" />
     <ClCompile Include="clock.cpp" />
     <ClCompile Include="tower.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="bindec.h" />
+    <ClInclude Include="timer.h" />
     <ClInclude Include="clock.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
