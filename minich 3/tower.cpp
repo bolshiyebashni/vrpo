@@ -1,4 +1,4 @@
-﻿#include <iostream>
+#include <iostream>
 #include <windows.h>  
 #include <string>
 #include <clocale>
@@ -6,6 +6,7 @@
 #include "bindec.h"
 #include "timer.h"
 #include "clock.h"
+#include "schedule.h"
 
 int main() {
 	SetConsoleCP(1251);
@@ -16,6 +17,7 @@ int main() {
 			<< " 1. Перевод числа из двоичной системы в десятичную и обратно.\n"
 			<< " 3. Таймер.\n"
 			<< " 2. Часы (вывод текущего времени).\n"
+			<< " 3. Расписание занятий на заданный день.\n"
 			<< " 6. Выход.\n> ";
 		std::cin >> c;
 		switch (c) {
@@ -47,6 +49,10 @@ int main() {
 			startTimer();
 		case '2': {
 			runClock();
+			break;
+		}
+		case '3': {
+			runSchedule();
 			break;
 		}
 		case '6':
