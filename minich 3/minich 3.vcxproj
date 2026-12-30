@@ -112,6 +112,8 @@
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8
+ %(AdditionalOptions)</AdditionalOptions>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -144,11 +146,15 @@
     <ClCompile Include="timer.cpp" />
     <ClCompile Include="clock.cpp" />
     <ClCompile Include="tower.cpp" />
+    <ClCompile Include="calendar.cpp" />
+    <ClCompile Include="schedule.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="bindec.h" />
     <ClInclude Include="timer.h" />
     <ClInclude Include="clock.h" />
+    <ClInclude Include="calendar.h" />
+    <ClInclude Include="schedule.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

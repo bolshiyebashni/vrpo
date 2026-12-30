@@ -1,4 +1,4 @@
-#include <iostream>
+﻿#include <iostream>
 #include <windows.h>  
 #include <string>
 #include <clocale>
@@ -7,17 +7,19 @@
 #include "timer.h"
 #include "clock.h"
 #include "schedule.h"
+#include "calendar.h"
 
 int main() {
-	SetConsoleCP(1251);
-	SetConsoleOutputCP(1251);
+	SetConsoleCP(CP_UTF8);
+	SetConsoleOutputCP(CP_UTF8);
 	char c = '0';
 	while (c != '6') {
 		std::cout << "\nВыберите пункт меню:\n"
 			<< " 1. Перевод числа из двоичной системы в десятичную и обратно.\n"
-			<< " 3. Таймер.\n"
 			<< " 2. Часы (вывод текущего времени).\n"
 			<< " 3. Расписание занятий на заданный день.\n"
+			<< " 4. Таймер.\n"
+			<< " 5. Календарь.\n"
 			<< " 6. Выход.\n> ";
 		std::cin >> c;
 		switch (c) {
@@ -45,8 +47,7 @@ int main() {
 			}
 			break;
 		}
-		case '3': {
-			startTimer();
+
 		case '2': {
 			runClock();
 			break;
@@ -55,12 +56,19 @@ int main() {
 			runSchedule();
 			break;
 		}
+		case '4': {
+			startTimer();
+		case '5': {
+			printCalendar();
+			break;
+		}
 		case '6':
 			std::cout << "Выход\n";
 			break;
 		default:
 			std::cout << "Выбран неправильный пункт меню\n";
 			break;
+		}
 		}
 	}
 	return 0;
